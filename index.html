@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MY BASS — custom cinematic bass tracks by BASSCINE.">
+  <meta name="theme-color" content="#B30504">
+  <title>MY BASS — Custom Cinematic Bass</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="MY BASS"><span class="brand-mark">▼</span><div>MY BASS<small data-i18n="brandSub">BASSCINE CUSTOM PRODUCTION</small></div></a>
+      <nav class="top-actions">
+        <div class="language-switch" aria-label="Language">
+          <button type="button" data-lang="en" class="active">EN</button>
+          <button type="button" data-lang="es">ES</button>
+          <button type="button" data-lang="pt">PT</button>
+        </div>
+        <a href="#packages" data-i18n="navPackages">Packages</a>
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a class="btn small" href="#order" data-i18n="navCreate">Create My Bass</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="kicker" data-i18n="heroKicker">A CUSTOM BASSCINE PRODUCTION</div>
+          <h1 data-i18n-html="heroTitle">YOUR STORY.<br><span class="pink">YOUR BASS.</span></h1>
+          <p class="hero-copy" data-i18n="heroCopy">Turn a person, car, brand, memory or special moment into an original cinematic bass track.</p>
+          <div class="actions">
+            <a class="btn pink" href="#order" data-i18n="heroCta">Create My Bass</a>
+            <a class="btn light" href="#packages" data-i18n="heroPackages">View Packages</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="speaker-ring"><div class="speaker-core">MY<br>BASS</div></div>
+          <div class="impact-lines"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <div class="shell">
+        <div class="kicker" data-i18n="packagesKicker">CHOOSE YOUR EXPERIENCE</div>
+        <h2 class="section-title" data-i18n-html="packagesTitle">MY BASS <span class="pink">PACKAGES</span></h2>
+        <p data-i18n="packagesCopy">Every request is reviewed before payment and creative work. Prices are in US dollars.</p>
+        <div id="packageCards" class="cards"></div>
+      </div>
+    </section>
+
+    <section id="how" class="section dark-section">
+      <div class="shell">
+        <div class="kicker" data-i18n="howKicker">A CONTROLLED CREATIVE PROCESS</div>
+        <h2 class="section-title" data-i18n-html="howTitle">HOW IT <span class="red-light">WORKS</span></h2>
+        <div class="steps">
+          <article class="step"><span>01</span><h3 data-i18n="step1Title">Send your story</h3><p data-i18n="step1Text">Choose a package and tell us what the track is about.</p></article>
+          <article class="step"><span>02</span><h3 data-i18n="step2Title">Content review</h3><p data-i18n="step2Text">We manually review every request before starting.</p></article>
+          <article class="step"><span>03</span><h3 data-i18n="step3Title">Pay securely with Stripe</h3><p data-i18n="step3Text">After content approval, you receive the official Stripe checkout link for your package.</p></article>
+          <article class="step"><span>04</span><h3 data-i18n="step4Title">Approve the lyrics</h3><p data-i18n="step4Text">After payment confirmation, you review the clean lyric version.</p></article>
+          <article class="step"><span>05</span><h3 data-i18n="step5Title">Production and delivery</h3><p data-i18n="step5Text">We create the final track and the additional items included in your package.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="section">
+      <div class="shell form-shell">
+        <div id="orderIntroPanel">
+          <div class="kicker" data-i18n="formKicker">START YOUR PROJECT</div>
+          <h2 class="section-title" data-i18n-html="formTitle">CREATE <span class="pink">MY BASS</span></h2>
+          <p data-i18n="formIntro">Complete the creative brief below. Sending the form does not create a payment obligation.</p>
+        </div>
+
+        <form id="orderForm" class="panel order-form">
+          <input type="hidden" name="customerLanguage" id="customerLanguage" value="en">
+          <div class="grid-2">
+            <div class="field"><label data-i18n="packageLabel">Package</label><select id="packageSelect" name="packageId" required></select></div>
+            <div class="field"><label data-i18n="nameLabel">Your name</label><input name="customerName" maxlength="120" required></div>
+            <div class="field"><label data-i18n="emailLabel">Email</label><input name="customerEmail" type="email" required></div>
+            <div class="field"><label data-i18n="phoneLabel">WhatsApp / phone (optional)</label><input name="customerPhone" maxlength="60"></div>
+            <div class="field"><label data-i18n="subjectTypeLabel">What is the track for?</label><select name="subjectType"><option value="Person" data-i18n="subjectPerson">Person</option><option value="Car or automotive project" data-i18n="subjectCar">Car or automotive project</option><option value="Brand or business" data-i18n="subjectBrand">Brand or business</option><option value="Special date" data-i18n="subjectDate">Special date</option><option value="Friends or family" data-i18n="subjectFamily">Friends or family</option><option value="Other" data-i18n="subjectOther">Other</option></select></div>
+            <div class="field"><label data-i18n="subjectNameLabel">Main name or project title</label><input name="subjectName" maxlength="160"></div>
+          </div>
+          <label class="check"><input name="useSubjectNameInLyrics" type="checkbox"><span data-i18n="useNameLabel">I authorize this name to appear in the lyrics.</span></label>
+          <div class="grid-2">
+            <div class="field"><label data-i18n="occasionLabel">Occasion or purpose</label><input name="occasion" maxlength="160"></div>
+            <div class="field"><label data-i18n="moodLabel">Desired mood</label><input name="mood" maxlength="500" placeholder="Heavy, cinematic, emotional, aggressive, celebratory..." data-i18n-placeholder="moodPlaceholder"></div>
+          </div>
+          <div class="field"><label data-i18n="storyLabel">Story and important details</label><textarea name="story" maxlength="6000" required></textarea></div>
+          <div class="grid-2">
+            <div class="field"><label data-i18n="requiredLabel">Required phrases</label><textarea name="requiredPhrases" maxlength="1500"></textarea></div>
+            <div class="field"><label data-i18n="avoidLabel">What should be avoided?</label><textarea name="avoidTerms" maxlength="1500"></textarea></div>
+          </div>
+          <label class="check"><input name="hasOwnLyrics" type="checkbox"><span data-i18n="ownLyricsLabel">I already have lyrics or an excerpt.</span></label>
+          <div class="field"><label data-i18n="lyricsTextLabel">Your lyrics or excerpt (optional)</label><textarea name="lyricsSubmitted" maxlength="12000"></textarea></div>
+          <div class="field"><label data-i18n="lyricsFileLabel">Lyrics file (optional)</label><input name="lyricsFile" type="file" accept=".txt,.pdf,.doc,.docx"></div>
+
+          <div class="grid-3">
+            <div class="field"><label data-i18n="photo1Label">Photo 1</label><input name="photo1" type="file" accept="image/*"></div>
+            <div class="field"><label data-i18n="photo2Label">Photo 2</label><input name="photo2" type="file" accept="image/*"></div>
+            <div class="field"><label data-i18n="photo3Label">Photo 3</label><input name="photo3" type="file" accept="image/*"></div>
+          </div>
+          <label class="check"><input name="photoConsent" type="checkbox"><span data-i18n="photoConsentLabel">I confirm I have permission to use the submitted images.</span></label>
+
+          <div id="channelPublicationFields" class="panel nested hidden">
+            <h3 data-i18n="channelTitle">BASSCINE channel publication</h3>
+            <div class="field"><label data-i18n="visibilityLabel">YouTube visibility preference</label><select name="youtubeVisibility"><option value="PUBLIC" data-i18n="visibilityPublic">Public</option><option value="UNLISTED" data-i18n="visibilityUnlisted">Unlisted — only people with the link</option></select></div>
+            <label class="check"><input name="publicationConsent" type="checkbox"><span data-i18n="publicationConsentLabel">I authorize publication on the BASSCINE channel, subject to final approval.</span></label>
+          </div>
+
+          <div id="exclusivePageFields" class="panel nested hidden">
+            <h3 data-i18n="exclusiveTitle">Exclusive public-by-link page</h3>
+            <p data-i18n="exclusiveNotice">Anyone who receives the page address will be able to view its public content.</p>
+            <div class="grid-2">
+              <div class="field"><label data-i18n="pageTitleLabel">Public page title</label><input name="exclusivePageTitle" maxlength="160"></div>
+              <div class="field"><label data-i18n="specialDateLabel">Special date description</label><input name="specialDateLabel" maxlength="120" placeholder="Example: Sofia's birthday" data-i18n-placeholder="datePlaceholder"></div>
+              <div class="field"><label data-i18n="specialDateInputLabel">Special date (optional)</label><input name="specialDate" type="date"></div>
+            </div>
+            <div class="field"><label data-i18n="pageDescriptionLabel">Public presentation text</label><textarea name="exclusivePageDescription" maxlength="1200"></textarea></div>
+            <div class="grid-2">
+              <div class="field"><label>Instagram</label><input name="publicInstagram"></div><div class="field"><label>YouTube</label><input name="publicYoutube"></div>
+              <div class="field"><label>TikTok</label><input name="publicTiktok"></div><div class="field"><label>Facebook</label><input name="publicFacebook"></div>
+              <div class="field"><label>X</label><input name="publicX"></div><div class="field"><label data-i18n="websiteLabel">Website</label><input name="publicWebsite"></div>
+              <div class="field"><label data-i18n="publicWhatsappLabel">Public WhatsApp / contact</label><input name="publicWhatsapp"></div>
+            </div>
+            <label class="check"><input name="publicPageConsent" type="checkbox"><span data-i18n="publicPageConsentLabel">I authorize the approved public content and links to appear on this public-by-link page.</span></label>
+          </div>
+
+          <div class="field"><label data-i18n="notesLabel">Additional notes</label><textarea name="notes" maxlength="3000"></textarea></div>
+          <div class="terms-box">
+            <label class="check"><input name="termsAccepted" type="checkbox" required><span data-i18n="termsAcceptedLabel">I accept the service terms and content review.</span></label>
+            <label class="check"><input name="creativeDirectionAccepted" type="checkbox" required><span data-i18n="creativeAcceptedLabel">I understand that melody, voice, arrangement and production choices are directed by MY BASS / BASSCINE.</span></label>
+            <label class="check"><input name="revisionPolicyAccepted" type="checkbox" required><span data-i18n="revisionAcceptedLabel">I understand that the package includes one objective lyric revision, not unlimited creative remakes.</span></label>
+          </div>
+          <div id="formStatus" class="status hidden"></div>
+          <button id="orderSubmitButton" class="btn pink" type="submit" data-i18n="submitOrder">Send My Request</button>
+        </form>
+
+        <div id="orderSuccess" class="panel success-card hidden">
+          <div class="kicker" data-i18n="successKicker">REQUEST RECEIVED</div>
+          <h2 class="section-title" data-i18n="successTitle">THANK <span class="pink">YOU</span></h2>
+          <p id="orderSuccessMessage"></p>
+          <p data-i18n="successCopy">Your request will be reviewed manually. Please do not make any payment until you receive the official Stripe checkout link.</p>
+          <button class="btn" type="button" onclick="resetOrderForm()" data-i18n="anotherOrder">Create Another Request</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="shell">
+        <div class="kicker">FAQ</div>
+        <h2 class="section-title" data-i18n-html="faqTitle">COMMON <span class="pink">QUESTIONS</span></h2>
+        <div class="faq-list">
+          <details><summary data-i18n="faqPayQ">How do I pay?</summary><p data-i18n="faqPayA">After your request is approved, you receive the official Stripe Payment Link for your selected package. Lyric creation begins only after payment confirmation.</p></details>
+          <details><summary data-i18n="faqUseQ">Can I use my track in videos?</summary><p data-i18n="faqUseA">Yes. The delivered final version may be used in your videos, social media, personal projects, commercial projects and your own channel, subject to the service terms.</p></details>
+          <details><summary data-i18n="faqRevisionQ">Can I request a completely different track?</summary><p data-i18n="faqRevisionA">The service includes objective corrections and one lyric review round. A new melody, style, voice or complete remake is a new production.</p></details>
+          <details><summary data-i18n="faqPageQ">Is the exclusive page private?</summary><p data-i18n="faqPageA">It is public by link. It is not indexed as a normal public catalog page, but anyone with the address may access its public content.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="my-tracks" class="section dark-section">
+      <div class="shell form-shell">
+        <h2 class="section-title" data-i18n-html="tracksTitle">MY <span class="red-light">TRACKS</span></h2>
+        <p data-i18n="tracksCopy">Enter your email to receive a temporary link to your completed exclusive pages.</p>
+        <form id="accessForm" class="inline-form"><input id="accessEmail" type="email" required placeholder="you@example.com"><button class="btn pink" type="submit" data-i18n="sendAccess">Send Access Link</button></form>
+        <div id="accessStatus" class="status hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-grid"><div class="brand"><span class="brand-mark">▼</span><div>MY BASS<small data-i18n="footerBrandSub">A BASSCINE PRODUCTION</small></div></div><div><span id="footerContact"></span><br><a href="privacy.html" data-i18n="privacy">Privacy</a> · <a href="terms.html" data-i18n="terms">Terms</a></div></div></footer>
+  <iframe name="bridgeFrame" id="bridgeFrame" class="bridge-frame" title="Secure form submission"></iframe>
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
